@@ -5,7 +5,7 @@
   "final": "https://www.360.one/asset/mutual-funds/downloads/",
   "title": "360 ONE Asset",
   "mentions": true,
-  "bytes": 659959
+  "bytes": 672835
  },
  "360 ONE Mutual Fund | portfolio": {
   "url": "https://www.360.one/asset/mutual-funds/downloads/",
@@ -13,7 +13,7 @@
   "final": "https://www.360.one/asset/mutual-funds/downloads/",
   "title": "360 ONE Asset",
   "mentions": true,
-  "bytes": 659959
+  "bytes": 672835
  },
  "ASK MUTUAL FUND | factsheet": {
   "url": "https://www.askmutualfund.com/#/downloads",
@@ -37,15 +37,15 @@
   "final": "https://www.abakkusmf.com/factsheet.html",
   "title": "Factsheet | Abakkus Mutual Fund",
   "mentions": true,
-  "bytes": 46483
+  "bytes": 47782
  },
  "Abakkus Mutual Fund | portfolio": {
   "url": "https://www.abakkusmf.com/statutory-disclosures.html",
   "status": 200,
   "final": "https://www.abakkusmf.com/statutory-disclosures.html",
   "title": "Statutory Disclosures | Abakkus Mutual Fund",
-  "mentions": false,
-  "bytes": 701446
+  "mentions": true,
+  "bytes": 745314
  },
  "Aditya Birla Sun Life Mutual Fund | factsheet": {
   "url": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/factsheets",
@@ -53,7 +53,7 @@
   "final": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/factsheets",
   "title": "Mutual Fund Fact Sheets - Aditya Birla Sun Life Mutual Fund",
   "mentions": true,
-  "bytes": 277196
+  "bytes": 278940
  },
  "Aditya Birla Sun Life Mutual Fund | portfolio": {
   "url": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio",
@@ -61,7 +61,7 @@
   "final": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio",
   "title": "Portfolio - Aditya Birla Sun Life Mutual Fund",
   "mentions": true,
-  "bytes": 270924
+  "bytes": 272668
  },
  "AlphaGrep Mutual Fund | factsheet": {
   "url": "https://www.alphagrepmf.ai/disclosures",
@@ -101,7 +101,7 @@
   "final": "https://www.axismf.com/downloads",
   "title": "Axis Mutual Fund Downloads | Fund Factsheets, Brochures &amp; More",
   "mentions": true,
-  "bytes": 120135
+  "bytes": 140663
  },
  "Axis Mutual Fund | portfolio": {
   "url": "https://www.axismf.com/statutory-disclosures",
@@ -109,7 +109,7 @@
   "final": "https://www.axismf.com/statutory-disclosures",
   "title": "Statutory Disclosures &amp; Policies | Axis MF",
   "mentions": false,
-  "bytes": 172845
+  "bytes": 193011
  },
  "Bajaj Finserv Mutual Fund | factsheet": {
   "url": "https://www.bajajamc.com/downloads?factsheet",
@@ -133,7 +133,7 @@
   "final": "https://bandhanmutual.com/downloads/factsheets",
   "title": "Bandhan Mutual Fund - Leading Online Mutual Fund Services in India",
   "mentions": false,
-  "bytes": 10496
+  "bytes": 10493
  },
  "Bandhan Mutual Fund | portfolio": {
   "url": "https://bandhanmutual.com/downloads/disclosures",
@@ -141,7 +141,7 @@
   "final": "https://bandhanmutual.com/downloads/disclosures",
   "title": "Bandhan Mutual Fund - Leading Online Mutual Fund Services in India",
   "mentions": false,
-  "bytes": 10494
+  "bytes": 10492
  },
  "Bank of India Mutual Fund | factsheet": {
   "url": "https://www.boimf.in/investor-corner#t1",
@@ -161,19 +161,13 @@
  },
  "Baroda BNP Paribas Mutual Fund | factsheet": {
   "url": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet",
-  "status": 200,
-  "final": "https://www.barodabnpparibasmf.in/downloads/monthly-factsheet",
-  "title": "Baroda BNP | Monthly Factsheet | MF India | SIP Investment",
-  "mentions": true,
-  "bytes": 144690
+  "status": null,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barodabnpparibasmf.in', port=443): Max retries exceeded with url: /downloads/monthly-facts"
  },
  "Baroda BNP Paribas Mutual Fund | portfolio": {
   "url": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
-  "status": 200,
-  "final": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-scheme",
-  "title": "Baroda BNP | Monthly Portfolio of Scheme | MF India | SIP Investment",
-  "mentions": true,
-  "bytes": 124492
+  "status": null,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.barodabnpparibasmf.in', port=443): Max retries exceeded with url: /downloads/monthly-portf"
  },
  "Canara Robeco Mutual Fund | factsheet": {
   "url": "https://www.canararobeco.com/documents/forms-downloads/forms-information-documents/information-documents/factsheets/",
@@ -181,7 +175,7 @@
   "final": "https://www.canararobeco.com/documents/forms-downloads/forms-information-documents/information-documents/factsheets/",
   "title": "Factsheets | Canara Robeco Mutual Fund",
   "mentions": true,
-  "bytes": 226746
+  "bytes": 229981
  },
  "Canara Robeco Mutual Fund | portfolio": {
   "url": "https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/",
@@ -189,7 +183,7 @@
   "final": "https://www.canararobeco.com/documents/statutory-disclosures/scheme-dashboard/scheme-monthly-portfolio/",
   "title": "Scheme Monthly Portfolio - Canara Robeco",
   "mentions": false,
-  "bytes": 220072
+  "bytes": 222343
  },
  "Capitalmind Mutual Fund | factsheet": {
   "url": "https://capitalmindmf.com/factsheet.html",
@@ -197,7 +191,7 @@
   "final": "https://capitalmindmf.com/factsheet.html",
   "title": "Factsheet | Capitalmind Mutual Fund",
   "mentions": true,
-  "bytes": 46173
+  "bytes": 46584
  },
  "Capitalmind Mutual Fund | portfolio": {
   "url": "https://capitalmindmf.com/statutory-disclosures.html",
@@ -205,7 +199,7 @@
   "final": "https://capitalmindmf.com/statutory-disclosures.html",
   "title": "Statutory Disclosures | Capitalmind Mutual Fund",
   "mentions": true,
-  "bytes": 603831
+  "bytes": 636368
  },
  "Choice Mutual Fund | factsheet": {
   "url": "https://choicemf.com/disclosures/factsheets",
@@ -213,7 +207,7 @@
   "final": "https://choicemf.com/disclosures/factsheets",
   "title": "Disclosures | Choice Mutual Fund",
   "mentions": true,
-  "bytes": 46347
+  "bytes": 69870
  },
  "Choice Mutual Fund | portfolio": {
   "url": "https://choicemf.com/disclosures/monthly-portfolio",
@@ -221,7 +215,7 @@
   "final": "https://choicemf.com/disclosures/monthly-portfolio",
   "title": "Disclosures | Choice Mutual Fund",
   "mentions": false,
-  "bytes": 46386
+  "bytes": 70016
  },
  "DSP Mutual Fund | factsheet": {
   "url": "https://www.dspim.com/downloads?category=Information%20Documents&sub_category=Factsheets",
@@ -229,7 +223,7 @@
   "final": "https://www.dspim.com/downloads?category=Information%20Documents&sub_category=Factsheets",
   "title": "Downloads",
   "mentions": true,
-  "bytes": 402256
+  "bytes": 403998
  },
  "DSP Mutual Fund | portfolio": {
   "url": "https://www.dspim.com/about-us/mandatory-disclosure/portfolio-disclosures",
@@ -237,7 +231,7 @@
   "final": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
   "title": "Portfolio Disclosures - DSP Mutual Funds",
   "mentions": true,
-  "bytes": 407708
+  "bytes": 410600
  },
  "Edelweiss Mutual Fund | factsheet": {
   "url": "https://www.edelweissmf.com/downloads/factsheets",
@@ -245,7 +239,7 @@
   "final": "https://www.edelweissmf.com/downloads/factsheets",
   "title": "Access Denied",
   "mentions": true,
-  "bytes": 395
+  "bytes": 397
  },
  "Edelweiss Mutual Fund | portfolio": {
   "url": "https://www.edelweissmf.com/statutory#Portfolio-of-Schemes",
@@ -253,7 +247,7 @@
   "final": "https://www.edelweissmf.com/statutory#Portfolio-of-Schemes",
   "title": "Access Denied",
   "mentions": false,
-  "bytes": 380
+  "bytes": 382
  },
  "Franklin Templeton Mutual Fund | factsheet": {
   "url": "https://www.franklintempletonindia.com/downloads/fund-literature",
@@ -277,7 +271,7 @@
   "final": "https://www.growwmf.in/downloads/fact-sheet",
   "title": "Downloads - Groww Mutual Funds",
   "mentions": true,
-  "bytes": 613651
+  "bytes": 692083
  },
  "Groww Mutual Fund | portfolio": {
   "url": "https://growwmf.in/statutory-disclosure/portfolio",
@@ -285,7 +279,7 @@
   "final": "https://growwmf.in/statutory-disclosure/portfolio",
   "title": "Statutory Disclosures - Groww Mutual Funds",
   "mentions": false,
-  "bytes": 426743
+  "bytes": 487666
  },
  "HDFC Mutual Fund | factsheet": {
   "url": "https://www.hdfcfund.com/mutual-funds/factsheets",
@@ -309,12 +303,15 @@
   "final": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources?Date=&Cap=&Doc=fund-factsheets",
   "title": "Download investor resources - Mutual Fund India | HSBC Asset Management",
   "mentions": true,
-  "bytes": 12657781
+  "bytes": 12998382
  },
  "HSBC Mutual Fund | portfolio": {
   "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/information-library",
-  "status": null,
-  "error": "ReadTimeout: HTTPSConnectionPool(host='www.assetmanagement.hsbc.co.in', port=443): Read timed out. (read timeout=30)"
+  "status": 200,
+  "final": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/information-library",
+  "title": "Information library - HSBC Mutual Fund India | HSBC Asset Management",
+  "mentions": false,
+  "bytes": 4664854
  },
  "Helios Mutual Fund | factsheet": {
   "url": "https://www.heliosmf.in/downloads/",
@@ -322,7 +319,7 @@
   "final": "https://www.heliosmf.in/downloads",
   "title": "Mutual Fund Forms, Factsheets &amp; Downloads | Helios Mutual Fund",
   "mentions": true,
-  "bytes": 1096561
+  "bytes": 1123164
  },
  "Helios Mutual Fund | portfolio": {
   "url": "https://www.heliosmf.in/portfolio-disclosure/",
@@ -330,7 +327,7 @@
   "final": "https://www.heliosmf.in/portfolio-disclosure",
   "title": "Portfolio Disclosure | Helios MF",
   "mentions": false,
-  "bytes": 242904
+  "bytes": 248436
  },
  "ICICI Prudential Mutual Fund | factsheet": {
   "url": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Historical%20Factsheets",
@@ -338,7 +335,7 @@
   "final": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Historical%20Factsheets",
   "title": "ICICI Pru",
   "mentions": false,
-  "bytes": 30984
+  "bytes": 32741
  },
  "ICICI Prudential Mutual Fund | portfolio": {
   "url": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Disclosures&subCatTabFilter=MonthlyPortfolioDisclosures",
@@ -346,7 +343,7 @@
   "final": "https://www.icicipruamc.com/news-and-media/downloads?currentTabFilter=Disclosures&subCatTabFilter=MonthlyPortfolioDisclosures",
   "title": "ICICI Pru",
   "mentions": false,
-  "bytes": 32543
+  "bytes": 32741
  },
  "ITI Mutual Fund | factsheet": {
   "url": "https://www.itiamc.com/downloads",
@@ -362,23 +359,23 @@
   "final": "https://www.itiamc.com/statuory-disclosure",
   "title": "ITI Mutual Fund",
   "mentions": true,
-  "bytes": 275637
+  "bytes": 275588
  },
  "Invesco Mutual Fund | factsheet": {
   "url": "https://www.invescomutualfund.com/literature-forms/factsheets",
-  "status": 200,
+  "status": 403,
   "final": "https://www.invescomutualfund.com/literature-forms/factsheets",
-  "title": "Invesco Mutual Fund Factsheets",
-  "mentions": true,
-  "bytes": 461608
+  "title": "Error Page",
+  "mentions": false,
+  "bytes": 312
  },
  "Invesco Mutual Fund | portfolio": {
   "url": "https://invescomutualfund.com/literature-and-form?tab=Complete",
-  "status": 200,
-  "final": "https://www.invescomutualfund.com/literature-forms/monthly-holdings/equity",
-  "title": "Monthly Holdings | Invesco Mutual Fund",
-  "mentions": true,
-  "bytes": 462794
+  "status": 403,
+  "final": "https://invescomutualfund.com/literature-and-form?tab=Complete",
+  "title": "Error Page",
+  "mentions": false,
+  "bytes": 310
  },
  "JM Financial Mutual Fund | factsheet": {
   "url": "https://www.jmfinancialmf.com/downloads/Factsheet",
@@ -402,7 +399,7 @@
   "final": "https://www.jioblackrockamc.com/statutory-disclosure/fund-documents/factsheet",
   "title": "JioBlackRock Mutual Fund",
   "mentions": true,
-  "bytes": 348527
+  "bytes": 317814
  },
  "Jio BlackRock Mutual Fund | portfolio": {
   "url": "https://www.jioblackrockamc.com/statutory-disclosure/disclosures/monthly-portfolio-disclosure",
@@ -410,23 +407,23 @@
   "final": "https://www.jioblackrockamc.com/statutory-disclosure/disclosures/monthly-portfolio-disclosure",
   "title": "JioBlackRock Mutual Fund",
   "mentions": false,
-  "bytes": 296963
+  "bytes": 264104
  },
  "Kotak Mahindra Mutual Fund | factsheet": {
   "url": "https://www.kotakmf.com/Information/forms-and-downloads/Information",
-  "status": 200,
-  "final": "https://validate.perfdrive.com/?ssa=c0623d32-36c6-4bbf-8df8-0bc2c80e3f25&ssb=93269205045&ssc=https%3A%2F%2Fwww.kotakmf.com%2FInformation%2Fforms-and-downloads%2FInformation&ssi=8317c737-cslf-4d9b-93d8-e9dd03159dc7&ssk=botmanager_support@radware.com&ssm=91267051808110545109629748404839&ssn=84321ff8a520c86bf4f89c43d13a2e6d809e473cac6a-b9c7-42ae-acf67d&sso=6a943f3c-8c50a3ffee9d80fec432cb03d68c79637c5905b9854d7c05&ssp=58398754451796149086179616006848258&ssq=31200640342163164474703421191636465794618&ssr=MjAuMTAyLjEwMi42NQ==&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/141.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0NzNjYWM2YS1iOWM3LTQyYWUtYWYzYy04YzUwYTNmZmVlOWQxLTE3OTYxMDM0MjE0NjUwLTAwNTJiOTg2YzllYzJjZmNiMjAxMCIsInV6bXgiOiI3ZmMwMDAyMTkwYWY5NS02MmUxLTRjODAtYmI5Yi0xOTZhM2MzNDFmNGExLTE3OTYxMDM0MjE0NjUwLTAxMGRhZTMyYTUyMGM4ZmZkMGUxMCIsInJkIjoia290YWttZi5jb20ifQ==",
-  "title": "Radware Captcha Page",
+  "status": 403,
+  "final": "https://www.kotakmf.com/Information/forms-and-downloads/Information",
+  "title": "403 Forbidden",
   "mentions": false,
-  "bytes": 15080
+  "bytes": 334
  },
  "Kotak Mahindra Mutual Fund | portfolio": {
   "url": "https://www.kotakmf.com/Information/forms-and-downloads",
-  "status": 200,
-  "final": "https://validate.perfdrive.com/?ssa=1a6ef81e-2d2f-4729-bc7f-a5c05dc939c7&ssb=93269205045&ssc=https%3A%2F%2Fwww.kotakmf.com%2FInformation%2Fforms-and-downloads&ssi=ff739376-cslf-4cc7-9426-0c4787cc2cee&ssk=botmanager_support@radware.com&ssm=91267051808110545109629748404839&ssn=84321ff8016e938a3d6eb1a8f7d32e6d809e56d1816a-8b54-44ce-8cf67d&sso=6a9435fb-c8188ea3132180fec432b05cfb39fef9f21e6a9a854d7c05&ssp=58398754451796149086179616006848258&ssq=31200640342163164474703421191636465794618&ssr=MjAuMTAyLjEwMi42NQ==&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/141.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNGU0ZmUwZDgtZmQxYi00OGU5LTllNDktNDFkMzkxZDZmMDcwMS0xNzk2MTAzNDIxNDY3MC0wMTBmYmY1ODJmM2FkMGQ1ZDBlMTAiLCJyZCI6ImtvdGFrbWYuY29tIiwiX191em1mIjoiN2Y5MDAwNTZkMTgxNmEtOGI1NC00NGNlLTg1ZmItYzgxODhlYTMxMzIxMS0xNzk2MTAzNDIxNDY3MC0wMDVlZjk4MTg1NmI3YzdhMzkxMTAifQ==",
-  "title": "Radware Captcha Page",
+  "status": 403,
+  "final": "https://www.kotakmf.com/Information/forms-and-downloads",
+  "title": "403 Forbidden",
   "mentions": false,
-  "bytes": 15068
+  "bytes": 334
  },
  "LIC Mutual Fund | factsheet": {
   "url": "https://www.licmf.com/downloads/factsheet",
@@ -434,7 +431,7 @@
   "final": "https://www.licmf.com/downloads/factsheet",
   "title": "Monthly Fact Sheets for LIC Mutual Fund",
   "mentions": true,
-  "bytes": 98638
+  "bytes": 98978
  },
  "LIC Mutual Fund | portfolio": {
   "url": "https://www.licmf.com/downloads/monthly-portfolio",
@@ -442,23 +439,23 @@
   "final": "https://www.licmf.com/downloads/monthly-portfolio",
   "title": "Monthly Portfolio / Fortnightly Portfolio - LIC Mutual Fund",
   "mentions": true,
-  "bytes": 97586
+  "bytes": 96596
  },
  "Mahindra Manulife Mutual Fund | factsheet": {
   "url": "https://www.mahindramanulife.com/downloads#investor",
   "status": 200,
   "final": "https://www.mahindramanulife.com/downloads#investor",
-  "title": "Mahindra Manulife Mutual Fund - Invest in Mutual Funds Online in India 2026",
+  "title": "Mahindra Manulife Mutual Fund: Invest in Mutual Funds Online",
   "mentions": false,
-  "bytes": 8986
+  "bytes": 9429
  },
  "Mahindra Manulife Mutual Fund | portfolio": {
   "url": "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
   "status": 200,
   "final": "https://www.mahindramanulife.com/downloads#mandatory-disclosures",
-  "title": "Mahindra Manulife Mutual Fund - Invest in Mutual Funds Online in India 2026",
+  "title": "Mahindra Manulife Mutual Fund: Invest in Mutual Funds Online",
   "mentions": false,
-  "bytes": 8986
+  "bytes": 9429
  },
  "Mirae Asset Mutual Fund | factsheet": {
   "url": "https://www.miraeassetmf.co.in/downloads/factsheet",
@@ -466,7 +463,7 @@
   "final": "https://www.miraeassetmf.co.in/downloads/factsheet",
   "title": "Mutual Fund Factsheets | How to Read a Factsheet  | Mirae Asset",
   "mentions": true,
-  "bytes": 154302
+  "bytes": 154641
  },
  "Mirae Asset Mutual Fund | portfolio": {
   "url": "https://www.miraeassetmf.co.in/downloads/portfolio",
@@ -474,7 +471,7 @@
   "final": "https://www.miraeassetmf.co.in/downloads/portfolio",
   "title": "Get Mutual Fund Portfolio Details Online | Mirae Asset",
   "mentions": true,
-  "bytes": 154290
+  "bytes": 154629
  },
  "Monarch Mutual Fund | portfolio": {
   "url": "https://www.monarchamc.in/forms-downloads/portfolio-holdings/monthly",
@@ -482,23 +479,23 @@
   "final": "https://www.monarchamc.in/forms-downloads/portfolio-holdings/monthly",
   "title": "Download Mutual Fund Forms &amp; Documents | Monarch Mutual Fund",
   "mentions": true,
-  "bytes": 91987
+  "bytes": 83871
  },
  "Motilal Oswal Mutual Fund | factsheet": {
   "url": "https://www.motilaloswalmf.com/downloads/factsheets",
   "status": 200,
   "final": "https://www.motilaloswalmf.com/downloads/factsheets",
-  "title": "Mutual Funds Investment- Buy and Invest in Mutual Fund Online",
+  "title": "Scheme Factsheets | Motilal Oswal Mutual Fund",
   "mentions": true,
-  "bytes": 44777
+  "bytes": 46027
  },
  "Motilal Oswal Mutual Fund | portfolio": {
   "url": "https://www.motilaloswalmf.com/downloads/scheme-portfolio-details",
   "status": 200,
   "final": "https://www.motilaloswalmf.com/downloads/scheme-portfolio-details",
-  "title": "Mutual Funds Investment- Buy and Invest in Mutual Fund Online",
+  "title": "Scheme Portfolio Details | Motilal Oswal Mutual Fund",
   "mentions": true,
-  "bytes": 44853
+  "bytes": 46168
  },
  "NJ Mutual Fund | factsheet": {
   "url": "https://downloads.njmutualfund.com/downloads.php",
@@ -506,7 +503,7 @@
   "final": "https://downloads.njmutualfund.com/downloads.php",
   "title": "Download regulatory and marketing resources",
   "mentions": true,
-  "bytes": 221633
+  "bytes": 224315
  },
  "NJ Mutual Fund | portfolio": {
   "url": "https://downloads.njmutualfund.com/downloads.php",
@@ -514,7 +511,7 @@
   "final": "https://downloads.njmutualfund.com/downloads.php",
   "title": "Download regulatory and marketing resources",
   "mentions": true,
-  "bytes": 221633
+  "bytes": 224315
  },
  "Navi Mutual Fund | factsheet": {
   "url": "https://navi.com/mutual-fund/downloads/factsheet",
@@ -522,7 +519,7 @@
   "final": "https://navi.com/mutual-fund/downloads/factsheet",
   "title": "Just a moment...",
   "mentions": true,
-  "bytes": 5801
+  "bytes": 5428
  },
  "Navi Mutual Fund | portfolio": {
   "url": "https://navi.com/mutual-fund/downloads/portfolio",
@@ -530,7 +527,7 @@
   "final": "https://navi.com/mutual-fund/downloads/portfolio",
   "title": "Just a moment...",
   "mentions": false,
-  "bytes": 5801
+  "bytes": 5426
  },
  "Nippon India Mutual Fund | factsheet": {
   "url": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
@@ -538,7 +535,7 @@
   "final": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
   "title": "MF Factsheets | Fundamentals &amp; Monthly Portfolios - Nippon India Mutual Fund",
   "mentions": true,
-  "bytes": 416739
+  "bytes": 419314
  },
  "Nippon India Mutual Fund | portfolio": {
   "url": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
@@ -546,7 +543,7 @@
   "final": "https://mf.nipponindiaim.com/investor-service/downloads/factsheet-portfolio-and-other-disclosures",
   "title": "MF Factsheets | Fundamentals &amp; Monthly Portfolios - Nippon India Mutual Fund",
   "mentions": true,
-  "bytes": 416739
+  "bytes": 419314
  },
  "Old Bridge Mutual Fund | factsheet": {
   "url": "https://oldbridgemf.com/statutory-disclosures.html",
@@ -554,7 +551,7 @@
   "final": "https://oldbridgemf.com/statutory-disclosures.html",
   "title": "Statutory Disclosures | Oldbridgemf",
   "mentions": true,
-  "bytes": 837394
+  "bytes": 871487
  },
  "Old Bridge Mutual Fund | portfolio": {
   "url": "https://oldbridgemf.com/statutory-disclosures.html",
@@ -562,7 +559,7 @@
   "final": "https://oldbridgemf.com/statutory-disclosures.html",
   "title": "Statutory Disclosures | Oldbridgemf",
   "mentions": true,
-  "bytes": 837394
+  "bytes": 871487
  },
  "PGIM India Mutual Fund | factsheet": {
   "url": "https://www.pgimindia.com/mutual-funds/forms-and-updates/Fund-Factsheet",
@@ -570,7 +567,7 @@
   "final": "https://www.pgimindia.com/mutual-funds/forms-and-updates/Fund-Factsheet",
   "title": "PGIM India Mutual Fund: Invest in Mutual Funds Online",
   "mentions": true,
-  "bytes": 406306
+  "bytes": 407701
  },
  "PGIM India Mutual Fund | portfolio": {
   "url": "https://www.pgimindia.com/mutual-funds/disclosures/Portfolios/Monthly-Portfolio",
@@ -578,7 +575,7 @@
   "final": "https://www.pgimindia.com/mutual-funds/disclosures/Portfolios/Monthly-Portfolio",
   "title": "PGIM India Mutual Fund: Invest in Mutual Funds Online",
   "mentions": true,
-  "bytes": 186326
+  "bytes": 187886
  },
  "PPFAS Mutual Fund | factsheet": {
   "url": "https://amc.ppfas.com/downloads/factsheet/",
@@ -586,7 +583,7 @@
   "final": "https://amc.ppfas.com/downloads/factsheet/",
   "title": "PPFAS Mutual Fund : Monthly Factsheet",
   "mentions": true,
-  "bytes": 666326
+  "bytes": 669890
  },
  "PPFAS Mutual Fund | portfolio": {
   "url": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
@@ -594,7 +591,7 @@
   "final": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
   "title": "PPFAS Mutual Fund : Portfolio Disclosure",
   "mentions": true,
-  "bytes": 443247
+  "bytes": 449368
  },
  "Quantum Mutual Fund | factsheet": {
   "url": "https://www.quantumamc.com/factsheets/combined/-1/0/0",
@@ -602,7 +599,7 @@
   "final": "https://www.quantumamc.com/factsheets/combined/-1/0/0",
   "title": "Download Monthly Mutual Fund Factsheets - Quantum Mutual Fund",
   "mentions": true,
-  "bytes": 144133
+  "bytes": 144685
  },
  "Quantum Mutual Fund | portfolio": {
   "url": "https://www.quantumamc.com/portfolio/combined/-1/1/0/0",
@@ -610,7 +607,7 @@
   "final": "https://www.quantumamc.com/portfolio/combined/-1/1/0/0",
   "title": "Fund Portfolio Combined Portfolio - Quantum Mutual Fund",
   "mentions": true,
-  "bytes": 150099
+  "bytes": 150651
  },
  "SBI Mutual Fund | factsheet": {
   "url": "https://www.sbimf.com/factsheets",
@@ -618,7 +615,7 @@
   "final": "https://www.sbimf.com/factsheets",
   "title": "SBI Mutual Fund Factsheets | Latest Scheme Performance & Portfolio Details",
   "mentions": true,
-  "bytes": 45139
+  "bytes": 45451
  },
  "SBI Mutual Fund | portfolio": {
   "url": "https://www.sbimf.com/portfolios",
@@ -626,7 +623,7 @@
   "final": "https://www.sbimf.com/portfolios",
   "title": "SBI Mutual Fund Portfolios | NAV, Market Values & Scheme Performance",
   "mentions": true,
-  "bytes": 46423
+  "bytes": 46735
  },
  "Samco Mutual Fund | factsheet": {
   "url": "https://www.samcomf.com/downloads",
@@ -634,7 +631,7 @@
   "final": "https://www.samcomf.com/downloads",
   "title": "Download Forms | Samco Mutual Fund",
   "mentions": true,
-  "bytes": 1161953
+  "bytes": 1162004
  },
  "Samco Mutual Fund | portfolio": {
   "url": "https://www.samcomf.com/StatutoryDisclosure",
@@ -642,7 +639,7 @@
   "final": "https://www.samcomf.com/StatutoryDisclosure",
   "title": "Statutory Disclosure - Samco Mutual Fund",
   "mentions": false,
-  "bytes": 4259156
+  "bytes": 4323278
  },
  "Shriram Mutual Fund | factsheet": {
   "url": "https://www.shriramamc.in/factsheet",
@@ -650,7 +647,7 @@
   "final": "https://www.shriramamc.in/factsheet",
   "title": "Mutual Fund Fact Sheets | Shriram Mutual Funds",
   "mentions": true,
-  "bytes": 262261
+  "bytes": 266920
  },
  "Shriram Mutual Fund | portfolio": {
   "url": "https://www.shriramamc.in/investor-statutory-disclosures",
@@ -658,7 +655,7 @@
   "final": "https://www.shriramamc.in/investor-statutory-disclosures",
   "title": "Statutory Disclosures | Shriram Mutual Funds",
   "mentions": true,
-  "bytes": 1327217
+  "bytes": 1354957
  },
  "Sundaram Mutual Fund | factsheet": {
   "url": "https://www.sundarammutual.com/fundwise-factsheet",
@@ -666,7 +663,7 @@
   "final": "https://www.sundarammutual.com/fundwise-factsheet",
   "title": "Sundaram Mutual Fund - Mutual Fund India, Mutual Funds Investment Online",
   "mentions": true,
-  "bytes": 375118
+  "bytes": 385481
  },
  "Sundaram Mutual Fund | portfolio": {
   "url": "https://www.sundarammutual.com/Monthly-Fortnightly-Adhoc-Portfolios",
@@ -674,7 +671,7 @@
   "final": "https://www.sundarammutual.com/Monthly-Fortnightly-Adhoc-Portfolios",
   "title": "Sundaram Mutual Fund - Mutual Fund India, Mutual Funds Investment Online",
   "mentions": true,
-  "bytes": 288492
+  "bytes": 298855
  },
  "Tata Mutual Fund | factsheet": {
   "url": "https://www.tatamutualfund.com/information-documents",
@@ -682,7 +679,7 @@
   "final": "https://www.tatamutualfund.com/information-documents/factsheets",
   "title": "Mutual Fund Factsheets - Tata Mutual Fund",
   "mentions": true,
-  "bytes": 281220
+  "bytes": 276733
  },
  "Tata Mutual Fund | portfolio": {
   "url": "https://www.tatamutualfund.com/schemes-related",
@@ -690,7 +687,7 @@
   "final": "https://www.tatamutualfund.com/schemes-related/scheme-factsheet",
   "title": "Scheme Factsheet Search - Tata Mutual Fund",
   "mentions": true,
-  "bytes": 396019
+  "bytes": 391226
  },
  "Taurus Mutual Fund | factsheet": {
   "url": "https://www.taurusmutualfund.com/factsheet",
@@ -698,7 +695,7 @@
   "final": "https://www.taurusmutualfund.com/factsheet",
   "title": "Factsheet | Taurus",
   "mentions": true,
-  "bytes": 74470
+  "bytes": 74340
  },
  "Taurus Mutual Fund | portfolio": {
   "url": "https://taurusmutualfund.com/monthly-portfolio",
@@ -706,7 +703,7 @@
   "final": "https://taurusmutualfund.com/monthly-portfolio",
   "title": "Monthly Portfolio | Taurus",
   "mentions": true,
-  "bytes": 76043
+  "bytes": 75861
  },
  "The Wealth Company Mutual Fund | factsheet": {
   "url": "https://www.wealthcompanyamc.in/literature-forms/scheme-documents/factsheets/",
@@ -714,7 +711,7 @@
   "final": "https://www.wealthcompanyamc.in/literature-forms/scheme-documents/factsheets/",
   "title": "Download Mutual Fund Forms &amp; Documents | Wealth Company AMC",
   "mentions": true,
-  "bytes": 136380
+  "bytes": 131702
  },
  "The Wealth Company Mutual Fund | portfolio": {
   "url": "https://www.wealthcompanyamc.in/literature-forms/portfolio-documents/monthly/",
@@ -722,7 +719,7 @@
   "final": "https://www.wealthcompanyamc.in/literature-forms/portfolio-documents/monthly/",
   "title": "Download Mutual Fund Forms &amp; Documents | Wealth Company AMC",
   "mentions": true,
-  "bytes": 173610
+  "bytes": 167660
  },
  "Trust Mutual Fund | factsheet": {
   "url": "https://www.trustmf.com/downloads?activeTab=factsheets",
@@ -744,9 +741,9 @@
   "url": "https://www.utimf.com/downloads/fact-sheet",
   "status": 200,
   "final": "https://www.utimf.com/downloads/fact-sheet",
-  "title": "UTI Mutual Fund Invest Online",
+  "title": "Download Mutual Fund Fact Sheets Online | UTI Mutual Fund",
   "mentions": true,
-  "bytes": 233168
+  "bytes": 571782
  },
  "UTI Mutual Fund | portfolio": {
   "url": "https://www.utimf.com/downloads/consolidate-all-portfolio-disclosure",
@@ -754,7 +751,7 @@
   "final": "https://www.utimf.com/downloads/consolidate-all-portfolio-disclosure",
   "title": "UTI Mutual Fund Invest Online",
   "mentions": true,
-  "bytes": 237373
+  "bytes": 573745
  },
  "Unifi Mutual Fund | factsheet": {
   "url": "https://unifimf.com/factsheet/",
@@ -762,7 +759,7 @@
   "final": "https://unifimf.com/factsheet/",
   "title": "Unifi MF Factsheet | Portfolio &amp; Key Metrics",
   "mentions": true,
-  "bytes": 224605
+  "bytes": 225886
  },
  "Unifi Mutual Fund | portfolio": {
   "url": "https://unifimf.com/statutorydocuments/#monthly-portfolio-disclosure",
@@ -770,7 +767,7 @@
   "final": "https://unifimf.com/statutorydocuments/#monthly-portfolio-disclosure",
   "title": "Statutory Documents | Unifi Mutual Fund",
   "mentions": true,
-  "bytes": 604091
+  "bytes": 618598
  },
  "Union Mutual Fund | factsheet": {
   "url": "https://www.unionmf.com/about-us/downloads/factsheets",
@@ -804,7 +801,7 @@
   "final": "https://www.zerodhacasefunds.com/resources/fund-documents",
   "title": "Fund Documents - Zerodha CASE Funds",
   "mentions": true,
-  "bytes": 279321
+  "bytes": 318760
  },
  "Zerodha Mutual Fund | portfolio": {
   "url": "https://www.zerodhafundhouse.com/resources/disclosures",
@@ -812,7 +809,7 @@
   "final": "https://www.zerodhacasefunds.com/resources/disclosures",
   "title": "Disclosures - Zerodha CASE Funds",
   "mentions": false,
-  "bytes": 769552
+  "bytes": 791710
  },
  "quant Mutual Fund | factsheet": {
   "url": "https://quantmutual.com/downloads/factsheet",
@@ -820,7 +817,7 @@
   "final": "https://quantmutual.com/downloads/factsheet",
   "title": "Mutual Funds India - Quant Fund, Quant Investments, Quant AMC",
   "mentions": true,
-  "bytes": 83194
+  "bytes": 71281
  },
  "quant Mutual Fund | portfolio": {
   "url": "https://quantmutual.com/statutory-disclosures",
@@ -828,6 +825,6 @@
   "final": "https://quantmutual.com/statutory-disclosures",
   "title": "Mutual Funds India - Quant Fund, Quant Investments, Quant AMC",
   "mentions": true,
-  "bytes": 124761
+  "bytes": 125429
  }
 }
